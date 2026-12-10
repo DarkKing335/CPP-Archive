@@ -1,0 +1,2 @@
+freopen("bt.INP", "r", stdin);
+	freopen("bt.OUT", "w", stdout);
